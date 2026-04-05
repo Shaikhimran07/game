@@ -176,6 +176,7 @@ document.addEventListener("keyup", () => {
   paddle.dx = 0;
 });
 
+
 // Rules toggle
 rulesBtn.addEventListener("click", () => rules.classList.add("show"));
 closeBtn.addEventListener("click", () => rules.classList.remove("show"));
